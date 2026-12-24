@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+input/
+data/raw/
+data/clean/
+data/features/
+data/splits/
